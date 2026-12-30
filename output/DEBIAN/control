@@ -1,10 +1,10 @@
 Source: xh
 Section: utils
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Homepage: https://github.com/ducaale/xh
 Package: xh
-Version: xh_VERSION-BUILD_VERSION~griffo
+Version: xh_VERSION-BUILD_VERSION~gaofn
 Architecture: SUPPORTED_ARCHITECTURES
 Depends: XH_DEPENDS
 Description: Friendly and fast tool for sending HTTP requests
